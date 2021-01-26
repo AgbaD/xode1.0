@@ -6,6 +6,8 @@ from app.models import Admin, Userlogs, Handbook
 from flask_migrate import Migrate
 import os
 
+import utils.transport
+import utils.session
 app = create_app(os.getenv('FLASK_CONFIG') or 'default')
 migrate = Migrate(app, db)
 
